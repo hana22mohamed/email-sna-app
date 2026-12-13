@@ -1,0 +1,12 @@
+{
+  "nodes": 1005,
+  "edges": 25571,
+  "density": 0.025342411448732432,
+  "reciprocity": 0.6933635759258535,
+  "self_loops": 642,
+  "largest_wcc": 986,
+  "largest_scc": 803,
+  "scc_avg_path": 2.5474824768713336,
+  "scc_diameter": 6,
+  "departments": 42
+}

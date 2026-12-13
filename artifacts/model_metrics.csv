@@ -1,0 +1,7 @@
+Feature Set,Model,Accuracy,Precision,Recall,F1-score,ROC-AUC
+Before-SNA,Logistic Regression,0.651,0.8982,0.3406,0.4939,0.651
+Before-SNA,Random Forest,0.651,0.8982,0.3406,0.4939,0.651
+Before-SNA,Gradient Boosting,0.651,0.8982,0.3406,0.4939,0.651
+After-SNA,Logistic Regression,0.8776,0.916,0.8316,0.8717,0.952
+After-SNA,Random Forest,0.8769,0.8721,0.8833,0.8776,0.9427
+After-SNA,Gradient Boosting,0.8871,0.888,0.8861,0.887,0.9549
